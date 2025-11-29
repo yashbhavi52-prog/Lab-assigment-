@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bhavishya Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#main" id="backtotop">Top</a>
+
+<!-- Header -->
+<header>
+  <div class="logo">Bhavishya</div>
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Hello, I'm <span class="animated-text">Full Stack Developer</span></h2>
+      <p>I build modern and responsive websites using HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="hero-image">
+      <img src="assets/profile.jpg" alt="Profile Image">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section about">
+    <h2>About Me</h2>
+    <p>
+      I am Bhavishya Makhija, a passionate student who loves building clean and
+      responsive websites with modern web technologies.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">HTML</div>
+      <div class="skill-card">CSS</div>
+      <div class="skill-card">JavaScript</div>
+      <div class="skill-card">Python</div>
+      <div class="skill-card">Git & GitHub</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio website.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Python Calculator</h3>
+        <p>A command-line calculator built using Python.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>To-Do App</h3>
+        <p>A task management app with modern UI.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <p>© 2025 Bhavishya Makhija | All rights reserved</p>
+</footer>
+
+<!-- JavaScript for Scroll Animations -->
+<script>
+  const skillCards = document.querySelectorAll('.skill-card');
+  const projectCards = document.querySelectorAll('.project-card');
+
+  function revealOnScroll() {
+    [...skillCards, ...projectCards].forEach(card => {
+      const cardTop = card.getBoundingClientRect().top;
+      const windowHeight = window.innerHeight;
+
+      if (cardTop < windowHeight - 50) {
+        card.classList.add('show');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+</script>
+
+</body>
+</html>
